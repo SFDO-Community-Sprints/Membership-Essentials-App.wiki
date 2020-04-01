@@ -29,7 +29,8 @@ Previous Data Models:
 ![Original ERD from Philly Sprint](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/blob/master/images/InitialDataModel.jpg)
 Image of InitialDataModel.jpg
 
-[notes from Philly - some resolved in later sprints]
+notes from Philly - *some resolved in later sprints
+
     * Benefits (or "membership/sponsorship" object)
          * Struggling to name this—it's confusing
          * Lookup to itself in order to create a hierarchy to relate for example benefit items to one membership purchase
