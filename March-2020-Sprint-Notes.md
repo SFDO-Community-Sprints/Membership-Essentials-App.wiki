@@ -89,3 +89,71 @@ Team chooses, custom object.
 ## Random thoughts
 
 * The ability to specify members automatically 
+
+April 1
+
+Requirements
+
+We've reviwed the list of requirements and confirmed that the model fits. Notes below
+
+* Track retention, renewal and reacquire
+    * "Benefits" object can encompass membership as well as sponsorship. And provides a high-level overview of allocated benefits and usage of those benefits
+* automate labeling of membership opps as new, renewal, reacquire
+    * Could be a future project
+* Individual memberships
+    * Tracked w/ Membership RT Benefits object + contact benefit role junction object
+* Dual & Household memberships
+    * Supported using one Benefits object and a Contact Benefit Role object for each "member" or recipient
+* Multiple Contacts attached to a membership, not necessarily tied to a Account
+    * Supported via Contact benefit role; detached from Account
+* benefits/or Membership can be assigned to specific or additional contacts - relevant for Organizational membership that grants benefits to a specific number of members
+    * Supported because Benefits don't flow down to Contacts via Account; Affiliations could be leveraged to automate if desired
+* Memberships without payment, eg, gift memberships & subscriptions
+    * Benefit does not need to be linked to an Opportunity
+* Free memberships
+    * see above
+* Membership levels & products
+    * Retains current flexiblity to use either a membership picklist on Benefit (rather than Opportunity) or use various record types or Products to track this
+* Overlapping membership levels, especially re: discounted levels like Senior or Student
+    * This is a business process decision to be made by the organization; could assign additional Benefit Items based on org business process. Example: senior + student discount; can be assigned additional Benefits Item; Benefits object could have a senior/student level picklist or simply choose one over the other, could use discouting in Opportunity Products.
+* Personal Benefit/non-tax deductible amount
+    * Flexiblity to use either Opportunity or Opportunity Product for this
+* Multiple memberships per contact
+    * Supported!
+* acknowledgements & receipting
+    * Payment acknowledgement/receiting continutes to be handled on the opporutnity, if desired Benefits emails could be created or automated
+* automate renewal creation
+    * Optional based on business processes (could automate this in many ways internally); not part of the initial package
+* automate renewal reminders
+    * See above
+* tying benefits to specific events, eg, seats, ads
+    * Have flexiblity to connect
+    * Could create a lookup relationship from benefit to campaign
+* marking memberships as lapsed
+    * End date field on Benefits object
+* grace period
+    * Defined by business process/future requirement
+* multi-year memberships
+    * Defined by business process/future requirement
+* membership # associated with Contact(s)
+    * Optional business process, could live on Contact or custom object
+* membership card
+    * Optional businss process
+* suspending memberships
+    * Could suspend either at Benefits level or at Benefit Contact Role - could automate using Affiliation status for business
+* organizational memberships
+    * Supported
+* periodic/recurring payments for memberships
+    * Payments are separate from benefits
+* suspension of membership if recurring payment missed
+    * Optional; could be automated/future
+* Communities compatibility/automation
+    * Supports all licenses
+* differentiate between membership benefit entitlements and actual receipt of benefits
+    * Optional "benefits use" object could be built or simply use picklist on benefit item
+* track if member declines benefits - relates to tax-deductibility as well
+    * Could be supported according to business processes
+* benefits over longer period of time, including over multiple events
+    * Supported
+
+
