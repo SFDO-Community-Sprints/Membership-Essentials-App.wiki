@@ -90,9 +90,9 @@ Team chooses, custom object.
 
 * The ability to specify members automatically 
 
-April 1
+### April 1
 
-Requirements
+## Requirements
 
 We've reviwed the list of requirements and confirmed that the model fits. Notes below
 
