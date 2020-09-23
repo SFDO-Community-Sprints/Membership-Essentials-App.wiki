@@ -10,6 +10,8 @@ We want to build out a modular solution with a simple, adaptable data model.
   - Who is eligible to receive a discount on the membership?
   - More generally, what are the business rules surrounding this membership type?
   - Upgrade and downgrade paths?
+  - Maintenance of membership dates
+    - How do we allow organizations to control when dates are propagated from the Membership level to the Membership Contact Role level?
 
 ## Payments and financial reporting
   - How do we connect dollars to memberships?
