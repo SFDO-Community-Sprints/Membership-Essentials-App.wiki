@@ -19,6 +19,7 @@ We want to build out a modular solution with a simple, adaptable data model.
   - Forecasting futures.
 
 ## Membership types and attributes
+  - What's the broadest, most flexible way to model membership types?
 
 ## Benefits
 
