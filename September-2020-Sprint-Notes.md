@@ -1,1 +1,18 @@
 We're getting started!
+
+We want to build out a modular solution with a simple, adaptable data model. 
+
+# Functional Areas We Want to Address
+
+- Modeling business rules
+  - Who is eligible to purchase a membership?
+  - Who is eligible to receive a discount on the membership?
+  - More generally, what are the business rules surrounding this membership type?
+  - Upgrade and downgrade paths?
+- Payments and financial reporting
+  - How do we connect dollars to memberships?
+  - Acknowledge that memberships and Opportunities are not 1:1 in many situations.
+- Membership types and attributes
+- Benefits
+- User experience in building memberships 
+  -  Automating connections to households/members
