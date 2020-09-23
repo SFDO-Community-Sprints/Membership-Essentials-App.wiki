@@ -16,6 +16,7 @@ We want to build out a modular solution with a simple, adaptable data model.
 ## Payments and financial reporting
   - How do we connect dollars to memberships?
   - Acknowledge that memberships and Opportunities are not 1:1 in many situations.
+  - Forecasting futures.
 
 ## Membership types and attributes
 
