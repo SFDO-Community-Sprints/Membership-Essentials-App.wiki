@@ -25,3 +25,13 @@ We want to build out a modular solution with a simple, adaptable data model.
 
 ## User experience in building memberships 
   -  Automating connections to households/members
+
+## Rollup Mechanisms
+  - On the Contact and on the Household, we'd want to be able to roll up special types of membership, or criteria about memberships (like that they just expired) from all of the memberships in which they participate.
+
+# Use Cases
+
+## Individual Lifetime Membership
+
+Note how this pulls in "Who", "Term", and "Benefits"
+
