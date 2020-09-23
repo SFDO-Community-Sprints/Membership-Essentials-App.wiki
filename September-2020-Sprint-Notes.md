@@ -12,6 +12,9 @@ We want to build out a modular solution with a simple, adaptable data model.
   - Upgrade and downgrade paths?
   - Maintenance of membership dates
     - How do we allow organizations to control when dates are propagated from the Membership level to the Membership Contact Role level?
+  - Tracking membership types
+    - How do we walk the divide between support small orgs that might use a picklist versus big orgs that might use a Product?
+      - Communities - what is the limitation around Products there? Would a Custom Object be better?
 
 ## Payments and financial reporting
   - How do we connect dollars to memberships?
