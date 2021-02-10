@@ -1,4 +1,4 @@
-* [Data Dictionary](https://docs.google.com/spreadsheets/d/1B1I9xvZy-TzkVSjIY2hMOYKR_Nkt3lSLpYklFZbz8ys/edit#gid=0)
+* [Data Dictionary](https://docs.google.com/spreadsheets/d/1B1I9xvZy-TzkVSjIY2hMOYKR_Nkt3lSLpYklFZbz8ys/edit#gid=0) - work in progress, able to track field-specific running commentary etc
 * [Metecho scratch org](https://metecho.herokuapp.com/repositories/membership-schema-and-benefits)
 * [Current model v4](https://drive.google.com/file/d/1zu1199WF7od-WmdEsRz2L1fSsu5cxvqJ/view?usp=sharing)
     * focuses on addressing membership concerns
