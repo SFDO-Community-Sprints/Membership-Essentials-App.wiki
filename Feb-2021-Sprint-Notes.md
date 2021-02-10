@@ -9,4 +9,4 @@ Chris Pifer, Jillian Niler, Amanda Styles, Duncan McGovern, Rachel Whaley
 
 ### Documentation
 * Some confusion re: where to find past documents and documentation
-* Added a [Data Dictionary] (https://docs.google.com/spreadsheets/d/1B1I9xvZy-TzkVSjIY2hMOYKR_Nkt3lSLpYklFZbz8ys/edit#gid=0)
+* Added a [Data Dictionary](https://docs.google.com/spreadsheets/d/1B1I9xvZy-TzkVSjIY2hMOYKR_Nkt3lSLpYklFZbz8ys/edit#gid=0)
