@@ -6,6 +6,9 @@ Chris Pifer, Jillian Niler, Amanda Styles, Duncan McGovern, Rachel Whaley
 * Discussion of CDM and how this plays in
 * Reliance (or not) on Products?
 * Additional "Membership Type" object vs using a picklist & custom settings or similar to control logic
+* Auto-creating Memberships from Opportunities
+* > Assumption that external systems will be creating Opportunities, would like to automate creating memberships for these
+* > Possible wizard NPSP-settings style for mapping business logic
 
 ### Documentation
 * Some confusion re: where to find past documents and documentation
