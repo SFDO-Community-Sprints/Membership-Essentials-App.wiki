@@ -1,0 +1,23 @@
+Welcome to the MembershipSchemaAndBenefits wiki!
+
+The package is a work in progress, documented in the pages outlined below
+
+[Membership Package Documentation](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/wiki/Membership-Package-Documentation)
+* Current data model, fields, automation that exists in the membership package work in progress
+
+[Solutioning](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/wiki/Solutioning)
+* Evolution of the data model
+* Use cases
+
+[Requirements](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/wiki/Requirements)
+* Long list of wishlist items and requirements
+* Some have been converted into Issues for package development
+    * **TO-DO** - indicate items that have been moved to issues; work to prioritize these
+
+[Membership Best Practices](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/wiki/Membership-Best-Practices)
+* Suggestions and guidance for getting the most out of existing NPSP functionality - work in progress, additions encouraged
+
+## Sprint-Specific Pages
+March 2020
+September 2020
+February 2021
