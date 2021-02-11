@@ -42,7 +42,7 @@ It will be important to provide a recommendation for orgs that use this package,
 3. Only ever have one Membership record per type of membership
 
 
-Wishlist items
+## Wishlist items
 * Ability to declaratively set start/end dates (one year vs calendar year vs specific dates throughout the year i.e., quarterly - do they get more or fewer days?)
 * Members of a household (automatically add all account contacts for some types of memberships)
     * One person vs couple vs whole family
