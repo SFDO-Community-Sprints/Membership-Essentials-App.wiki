@@ -13,5 +13,12 @@ If you go to the NPSP Settings tab, then click on Donations in the sidebar and t
 NPSP assumes that a user will manually fill in Membership Start Date, Membership End Date, Member Level and Membership Origin every time a membership opportunity is created. This is a great place to build some automation to save end users time.
 * Automate start date to today
 * Automate end date based on your business processes (for instance, today + 365 or account end date + 365, whichever is greater)
-* Automate member level based on amount
+* Automate member level based on amount (and/or program and/or recurring status)
+* Automate origin based on original join date (from account) and membership date
+
+Other common customizations:
+* Custom field to indicate "program" (examples: Legacy Society, Major Donor Program, Monthly Sustainers)
+* Customizations for recurring memberships
+* Reports to email and/or mail people up for renewal
+* Reports to email and/or mail lapsed members
 
