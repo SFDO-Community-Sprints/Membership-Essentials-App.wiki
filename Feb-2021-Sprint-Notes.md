@@ -1,5 +1,5 @@
 # Project Team
-Chris Pifer, Jillian Niler, Amanda Styles, Duncan McGovern, Rachel Whaley, Brandon Mead, Emily Wilson, Michael Beaty
+Chris Pifer, Jillian Niler, Amanda Styles, Duncan McGovern, Rachel Whaley, Brandon Mead, Emily Wilson, Michael Beaty, Rex Clark
 
 ## Discussion 2/10
 * Review of the current schema
@@ -40,3 +40,13 @@ It will be important to provide a recommendation for orgs that use this package,
     * Closest match to existing NPSP model
 2. 
 3. Only ever have one Membership record per type of membership
+
+
+Wishlist items
+* Ability to declaratively set start/end dates (one year vs calendar year vs specific dates throughout the year i.e., quarterly - do they get more or fewer days?)
+* Members of a household (automatically add all account contacts for some types of memberships)
+    * One person vs couple vs whole family
+* Automated renewal reminders (how many days before) - sends email
+* Ability to easily extend/renew membership
+* Different levels of membership
+* Set logic for whether an overlapping membership extends/renews or is counted as an extra gift/non-membership
