@@ -40,38 +40,3 @@ It will be important to provide a recommendation for orgs that use this package,
     * Closest match to existing NPSP model
 2. 
 3. Only ever have one Membership record per type of membership
-
-
-## Wishlist items
-* Ability to declaratively set start/end dates (one year vs calendar year vs specific dates throughout the year i.e., quarterly - do they get more or fewer days?)
-    * Monthly or quarterly renewals as well as annual
-* Automate renewal period
-    * X days before end date
-    * Grace period - new membership or extend it?
-* Members of a household (automatically add all account contacts for some types of memberships)
-    * One person vs couple vs whole family
-* Automated renewal reminders (how many days before) - sends email
-    * Different based on Type?
-* Ability to easily extend/renew membership
-* **Different levels of membership**
-* Set logic for whether an overlapping membership extends/renews or is counted as an extra gift/non-membership
-* Option for membership approval
-    * Foster care - may need to ensure someone can't auto-access
-    * Is a person actually an alum?
-* Application form for someone becoming a member
-* **Standard reporting**
-    * All members, active members, expired members
-    * Overlapping memberships
-    * Memberships without contact roles (already an Issue) 
-* Membership cards
-    * Bar code and/or [QR code?!](https://sfdctechie.wordpress.com/2017/09/02/generate-qr-code-for-any-salesforce-object/#:~:text=Fill%20field%20name%20with%20%E2%80%9CQR)
-    * VF to print off cards
-    * Is it valid or expired?
-* **Gift Memberships**
-    * Anonymous gift memberships (email notification suppression?)
-* Limit one membership per household
-    * Accidentally purchase multiple memberships
-    * What happens when a second transaction comes up?
-* **Customization guide/great documentation/suggestions for a few data models**
-* Different member levels for different types
-    * "Nested" levels
