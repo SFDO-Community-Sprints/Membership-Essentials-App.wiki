@@ -11,4 +11,10 @@ Behold: [Object Model](https://drive.google.com/file/d/1zu1199WF7od-WmdEsRz2L1fS
 **Data Dictionary**
 This [working document](https://docs.google.com/spreadsheets/d/1B1I9xvZy-TzkVSjIY2hMOYKR_Nkt3lSLpYklFZbz8ys/edit#gid=0) shows existing fields in the package.
 
-**Automation**
+**Automation/Code**
+* Contact Trigger:
+* Trigger Handler Class: Starting point to handle complex logic set into a trigger.
+* ConfigurationService Class:
+* Contact Handler Class: 
+* MembershipContactRoleService Class: 
+
