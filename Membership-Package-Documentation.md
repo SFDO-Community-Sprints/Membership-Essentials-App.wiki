@@ -1,0 +1,14 @@
+**Data Model**
+
+The Membership Schema uses a mix of Standard, NPSP, and Custom objects. It has been designed so that NPSP is not a dependency - you can use this model on its own.
+
+![Object Model](https://drive.google.com/file/d/1zu1199WF7od-WmdEsRz2L1fSsu5cxvqJ/view)
+
+**Custom Objects**
+* Membership: This is the main object in the model and represents the membership for this account and/or contact. 
+* Membership Contact Role: This is similar to an Opportunity Contact Role and connects contacts to the membership. One membership may have many membership contact roles.
+
+**Data Dictionary**
+This [working document](https://docs.google.com/spreadsheets/d/1B1I9xvZy-TzkVSjIY2hMOYKR_Nkt3lSLpYklFZbz8ys/edit#gid=0) shows existing fields in the package.
+
+**Automation**
