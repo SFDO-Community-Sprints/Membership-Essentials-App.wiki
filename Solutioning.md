@@ -20,8 +20,7 @@ ability to relate to an account (household or organization) and/or one/multiple 
 ### Fundraising
 * May or may not include membership fees in donations reporting
 
-### Programs Use Case
-* Foster parents become members
+### Foster parents
 * Membership card provides access
     * Clothing closets
     * Food pantries
