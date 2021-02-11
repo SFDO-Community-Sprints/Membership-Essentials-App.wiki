@@ -4,6 +4,7 @@ Welcome to the MembershipSchemaAndBenefits wiki!
 * Review Requirements page and identify MVP candidates; move these to Issues for development
 * Continue to build MVP features
 * Testing/validation
+* Get set up with Metecho
 
 ### Wiki Pages Overview
 [Membership Package Documentation](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/wiki/Membership-Package-Documentation)
