@@ -2,7 +2,7 @@
 
 The Membership Schema uses a mix of Standard, NPSP, and Custom objects. It has been designed so that NPSP is not a dependency - you can use this model on its own.
 
-![Object Model](https://drive.google.com/file/d/1zu1199WF7od-WmdEsRz2L1fSsu5cxvqJ/view)
+Behold: [Object Model](https://drive.google.com/file/d/1zu1199WF7od-WmdEsRz2L1fSsu5cxvqJ/view)
 
 **Custom Objects**
 * Membership: This is the main object in the model and represents the membership for this account and/or contact. 
