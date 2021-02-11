@@ -1,6 +1,12 @@
 # Project Team
 Chris Pifer, Jillian Niler, Amanda Styles, Duncan McGovern, Rachel Whaley, Brandon Mead, Emily Wilson, Michael Beaty, Rex Clark
 
+### Sprint Accomplishments
+* Continued to validate proposed data model; brainstormed additional use cases & wishlist features
+* Consolidated and improved documentation, project Wiki organization, and requirements
+* Additional code-based automation created re: membership rollups
+* New best-practices page for using existing NPSP membership functionality
+
 ## Discussion 2/10
 * Review of the current schema
 * Discussion of CDM and how this plays in
