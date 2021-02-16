@@ -1,5 +1,7 @@
 Welcome to the MembershipSchemaAndBenefits wiki!
 
+[Power of Us Hub Group](https://powerofus.force.com/s/group/0F91E000000brP3SAI/sprint-project-membership-benefits)
+
 ### Next Steps:
 * Review Requirements page and identify MVP candidates; move these to Issues for development
 * Continue to build MVP features
