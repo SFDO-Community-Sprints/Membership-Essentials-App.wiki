@@ -3,10 +3,11 @@ Welcome to the MembershipSchemaAndBenefits wiki!
 [Power of Us Hub Group](https://powerofus.force.com/s/group/0F91E000000brP3SAI/sprint-project-membership-benefits)
 
 ### Next Steps:
+* Continue use of Metecho!
 * Review Requirements page and identify MVP candidates; move these to Issues for development
 * Continue to build MVP features
 * Testing/validation
-* Get set up with Metecho
+* Identify some 'optional' features (i.e., Opportunity-related) that could be handled using Flow(s) that could be easily switched on/off depending on needs/use cases. This could serve as the foundation for Apex with UI-controlled settings while being lighter-weight to set up as needs are refined
 
 ### Wiki Pages Overview
 [Membership Package Documentation](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/wiki/Membership-Package-Documentation)
@@ -28,3 +29,4 @@ Welcome to the MembershipSchemaAndBenefits wiki!
 * March 2020
 * September 2020
 * February 2021
+* June 2021
