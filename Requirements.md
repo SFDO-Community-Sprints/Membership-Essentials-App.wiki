@@ -3,7 +3,7 @@ We've reviewed the list of requirements and confirmed that the model fits. Notes
 ## **Membership**
 
 * Track memberships or distinct types of memberships
-    * "Membership" object can encompass membership as well as sponsorship. And provides a high-level overview of allocated benefits and usage of those benefits
+    * "Membership" object can encompass membership as well as sponsorship (Corporate Memberships). And provides a high-level overview of allocated benefits and usage of those benefits
     * Record Types could be used for define sponsorships, benefits, and other specific distinctions
     *Could have different types of membership (ex. Individual and Business) with different $ requirements for each level ($500 may qualify for Individual Gold Membership or only a Silver Membership for a Business)
 * Ability to declaratively set start/end dates (one year vs calendar year vs specific dates throughout the year i.e., quarterly - do they get more or fewer days?)
