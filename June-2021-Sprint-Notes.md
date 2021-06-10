@@ -11,4 +11,4 @@
 Agreed to all focus on keeping it simple & postponing financial (Opportunity) automation. Could consider building some Flows in a future sprint that could be easily switched off or cloned/updated to handle membership <> Opportunity automation
 
 # Day 2
-* Focused on development
+* Focused on development - key questions included whether to use Custom Metadata or Custom Settings, and how best to structure Issues for future work in additional sprints
