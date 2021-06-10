@@ -9,3 +9,6 @@
 > * Sounds like up/downgrades may become a part of this package in the future
 
 Agreed to all focus on keeping it simple & postponing financial (Opportunity) automation. Could consider building some Flows in a future sprint that could be easily switched off or cloned/updated to handle membership <> Opportunity automation
+
+# Day 2
+* Focused on development
