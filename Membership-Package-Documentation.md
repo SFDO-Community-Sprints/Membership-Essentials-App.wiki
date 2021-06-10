@@ -1,3 +1,17 @@
+# Current Functionality
+
+### Membership Dates & Status
+[What does the package currently do]?
+
+### Membership Contact Roles
+[What does the package currently do]?
+
+## Setup Steps
+* New scratch org: assign the Manage Memberships permission set
+* Automated reminder users will need to add a org-wide email address, specific that address for the Automated Process User in Automation settings, and schedule the Flow
+
+# Configuration & Technical
+
 **Data Model**
 
 The Membership Schema uses a mix of Standard, NPSP, and Custom objects. It has been designed so that NPSP is not a dependency - you can use this model on its own.
@@ -14,9 +28,10 @@ Behold: [Object Model](https://drive.google.com/file/d/1zu1199WF7od-WmdEsRz2L1fS
 * ConfigurationService Class:
 * Contact Handler Class: 
 * MembershipContactRoleService Class: 
+* Flow
 
 **Other Configuration**
-* Permission Set: "Manage Memberships"
+* Permission Set: "Manage Memberships" - will need to assign when creating a new scratch org to access previous work
 
 **Data Dictionary**
 This [working document](https://docs.google.com/spreadsheets/d/1B1I9xvZy-TzkVSjIY2hMOYKR_Nkt3lSLpYklFZbz8ys/edit#gid=0) shows existing fields in the package.
