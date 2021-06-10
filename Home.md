@@ -5,6 +5,7 @@ Welcome to the MembershipSchemaAndBenefits wiki!
 ### Next Steps:
 * Continue use of Metecho!
 * Review Requirements page and identify MVP candidates; move these to Issues for development
+    * Improve documentation
 * Continue to build MVP features
 * Testing/validation
 * Identify some 'optional' features (i.e., Opportunity-related) that could be handled using Flow(s) that could be easily switched on/off depending on needs/use cases. This could serve as the foundation for Apex with UI-controlled settings while being lighter-weight to set up as needs are refined
