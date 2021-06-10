@@ -8,7 +8,7 @@ Welcome to the MembershipSchemaAndBenefits wiki!
 * Determine guidelines for more/less sophisticated use cases (i.e., whether or not an org is going to use Products) and user stories for each
     * Determine whether to support both paths and to what degree (i.e., build automation to renew memberships based on a trigger on Opportunity Product & Opportunity, and let a custom setting or custom metadata determine which to use)
 * Review Requirements page and identify MVP candidates; move these to Issues for development
-    * Improve documentation
+    * Improve documentation!!
 * Continue to build MVP features
 * Testing/validation
 * Identify some 'optional' features (i.e., Opportunity-related) that could be handled using Flow(s) that could be easily switched on/off depending on needs/use cases. This could serve as the foundation for Apex with UI-controlled settings while being lighter-weight to set up as needs are refined
