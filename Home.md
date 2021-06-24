@@ -30,7 +30,8 @@ Welcome to the MembershipSchemaAndBenefits wiki!
 * Suggestions and guidance for getting the most out of existing NPSP functionality - work in progress, additions encouraged
 
 ### Sprint-Specific Pages
-* March 2020
-* September 2020
-* February 2021
-* June 2021
+* [March 2020](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/wiki/March-2020-Sprint-Notes)
+* [September 2020](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/wiki/September-2020-Sprint-Notes)
+* [February 2021](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/wiki/Feb-2021-Sprint-Notes)
+* [June 2021 sprint #1](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/wiki/June-2021-Sprint-Notes)
+* [June 2021 sprint #2 - TBA]
