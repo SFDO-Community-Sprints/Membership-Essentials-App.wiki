@@ -2,7 +2,7 @@ Welcome to the MembershipSchemaAndBenefits wiki!
 
 [Power of Us Hub Group](https://powerofus.force.com/s/group/0F91E000000brP3SAI/sprint-project-membership-benefits)
 
-##Note
+## Note
 Using a combination of Cumulus & Metecho has contributed to open Tasks & unmerged branches; try to wrap everything up at the end of each sprint so the next sprint doesn't have to start by figuring out what still needs to be merged.
 
 ### Next Steps:
