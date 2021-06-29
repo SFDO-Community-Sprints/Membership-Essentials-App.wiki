@@ -157,3 +157,8 @@ We've reviwed the list of requirements and confirmed that the model fits. Notes 
     * Supported
 
 
+### Sprint 2020 Virtual Sprint (may relate to this Sprint, but if not it relates to the March 2020 Sprint)
+* Created v4 schema
+    * benefits catalogue/used objects could fit into schema but not mapped out as out of scope for this Sprint
+* Implemented v4 schema in scratch org with custom fields and relationships
+* Discussed and solidified decisions made in prior groups regarding membership, ensuring flexibilitiy for a range of use cases
