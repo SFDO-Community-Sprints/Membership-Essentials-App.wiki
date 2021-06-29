@@ -76,7 +76,7 @@ We've reviewed the list of requirements and confirmed that the model fits. Notes
     * Payments are separate from memberships
     *Can be handled on Opportunity with Payments, or even Recurring Donations (utilizing NPSP)
 suspension of membership if recurring payment missed (Optional; could be automated/future)
-* Limit one membership per household
+* **Won't** Limit one membership per household (after subsequent discussions multiple memberships will be allowed per household)
     * Accidentally purchase multiple memberships
     * What happens when a second transaction comes up?
 * Standard reporting
