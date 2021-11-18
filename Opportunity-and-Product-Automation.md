@@ -12,7 +12,7 @@ Loop and identify Membership products, and contact/account pairs
 Query for set of active membership for contact/account pairs
 Work Queue for transactions to resolve is dissociated OLI's
 Ranking of upgrade/downgrade is simple decimal number on the product
-End date upgrade/downgrade renewal behavior
+End date upgrade/downgrade renewal behavior (2 fields, one for upgrade, one downgrade)
 - Immediate - start date to today, extend end date by new term
 - Append - start date to end of current membership, extend end date 
 - Prorate - [there be dragons here], you can override price with your own automation
@@ -36,7 +36,9 @@ Product upgrade rule picklist
 Linking process
 - Contact, Account match
 - Product family alignment is required - only link products within the same family
-- Discontinued products should link to renewal product,
+- Identify if new membership is upgrade or downgrade (sort by number sequence, if equal, simple renewal)
+- Apply appropriate renewal rules from product to update identify membership record
+
 
 Product status (3 checkboxes)
 - Renewable with renewal automation
