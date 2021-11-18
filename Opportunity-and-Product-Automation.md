@@ -1,0 +1,55 @@
+Standard recurrence (monthly, annual memberships) use NPSP recurring donations, or whatever means you choose (not in this package)
+Installment memberships (single opportunity with payments)
+Opportunity amount paid > 0 triggers update to the membership end date.
+Trigger on Opportunity that loops through OLI and updates memberships.
+
+Package provides a single checkbox - trigger membership updates, can be triggered off of NPSP amount paid field, or whatever else using a flow template.
+Clone flow - adapt to your business rules.
+
+Opp Trigger
+Collect OLI's
+Loop and identify Membership products, and contact/account pairs
+Query for set of active membership for contact/account pairs
+Work Queue for transactions to resolve is dissociated OLI's
+Ranking of upgrade/downgrade is simple decimal number on the product
+End date upgrade/downgrade renewal behavior
+- Immediate - start date to today, extend end date by new term
+- Append - start date to end of current membership, extend end date 
+- Prorate - [there be dragons here], you can override price with your own automation
+Renewal - always append
+Grace periods -
+- setting +/- days from end date
+
+Product upgrade rule picklist
+- Add to approval queue - approved checkbox - triggers customer generated automation
+- Update existing membership
+- Create duplicate membership
+
+
+
+
+- Available for new memberships
+- Available for renewals only
+- Discontinued 
+- Active
+
+Linking process
+- Contact, Account match
+- Product family alignment is required - only link products within the same family
+- Discontinued products should link to renewal product,
+
+Product status (3 checkboxes)
+- Renewable with renewal automation
+- Active - standard field, cannot use if inactive
+- Not for new members
+
+If R&N&A - renew to same product
+If R&!A - validation rule, require replacement product
+If !R - ignore for membership  
+
+Include a memberships completed flag once automation has run.
+Check if product is a membership product, if it is, automate memberships, need contact/account lookup on OLI to identify where membership is going...
+
+
+Checkbox enable GAU/GAU Allocation linkage to product.
+
