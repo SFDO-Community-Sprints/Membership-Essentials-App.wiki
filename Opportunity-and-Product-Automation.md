@@ -37,7 +37,9 @@ If isActive = FALSE  AND isRenewable = TRUE then there must be a Successor Produ
 
 **Renewals Engine**
 If isRenewable && isActive - renew to same product
+
 If isRenewable && !isActive - renew to Successor Product
+
 If !isRenewable - do not generate renewal  
 
 Linking process
