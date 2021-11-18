@@ -55,3 +55,11 @@ Check if product is a membership product, if it is, automate memberships, need c
 
 Checkbox enable GAU/GAU Allocation linkage to product.
 
+Opportunity Fields:
+Membership_Ready_To_Be_Created__C - When set to true, will kick off the membership creation process, based on the opportunity product line records.  
+Membership_Process_Completed__c - Set once the Membership creation process is done, to prevent the creation process being run again.
+
+Opportunity Product Line Fields:
+Account: Lookup to account record
+Contact: Lookup to contact record
+
