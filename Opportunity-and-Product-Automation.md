@@ -27,11 +27,18 @@ Product upgrade rule picklist
 
 
 
+**Product Fields added**
+- Available for new memberships (Boolean: is_For_New_Memberships__c)
+- Is Renewable (Boolean: isRenewable__c)
+- Successor Product (Lookup to Product2, filter by not the same product Id and Successor Product has isActive = TRUE)
 
-- Available for new memberships
-- Available for renewals only
-- Discontinued 
-- Active
+**Product Validation Rule Added**
+If isActive = FALSE  AND isRenewable = TRUE then there must be a Successor Product
+
+**Renewals Engine**
+If isRenewable && isActive - renew to same product
+If isRenewable && !isActive - renew to Successor Product
+If !isRenewable - do not generate renewal  
 
 Linking process
 - Contact, Account match
@@ -40,14 +47,7 @@ Linking process
 - Apply appropriate renewal rules from product to update identify membership record
 
 
-Product status (3 checkboxes)
-- Renewable with renewal automation
-- Active - standard field, cannot use if inactive
-- Not for new members
 
-If R&N&A - renew to same product
-If R&!A - validation rule, require replacement product
-If !R - ignore for membership  
 
 Include a memberships completed flag once automation has run.
 Check if product is a membership product, if it is, automate memberships, need contact/account lookup on OLI to identify where membership is going...
