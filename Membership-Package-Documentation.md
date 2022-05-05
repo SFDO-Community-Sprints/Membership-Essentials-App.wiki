@@ -10,6 +10,9 @@
 * New scratch org: assign the Manage Memberships permission set
 * Automated reminder users will need to add a org-wide email address, specific that address for the Automated Process User in Automation settings, and schedule the Flow
 
+##Getting Started
+*Start by adding standard membership(s) to Products. Custom fields available for membership Products include Renewal Option, Term, Term Unit, Grace Period (Days), Downgrade Path, and Upgrade Path. _(NOTE: A Product type for memberships has not been added at this time since Products cannot be deleted, only archived. Therefore, if a Product with a Membership Type was archived, this would prevent the org from being able to remove the managed package in the future. Alternatively, users can add Membership as a Product type themselves if they would like a different Page Layout for Membership Type Products.)_
+
 # Configuration & Technical
 
 **Data Model**
