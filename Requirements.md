@@ -48,34 +48,34 @@ We've reviewed the list of requirements and confirmed that the model fits. Notes
     * could be multiple active memberships
 * Personal Membership/non-tax deductible amount
     * Flexibility to use either Opportunity or Opportunity Product for this
-* acknowledgements & receipting
+* Acknowledgements & receipting
     * Payment acknowledgement/receipting continues to be handled on the opportunity
-* membership card or other notifications
+* Membership card or other notifications
     * Optional business process
     * Emails could be created or automated based on the Membership object attributes
     * Bar code and/or [QR code?!](https://sfdctechie.wordpress.com/2017/09/02/generate-qr-code-for-any-salesforce-object/#:~:text=Fill%20field%20name%20with%20%E2%80%9CQR)
     * VF to print off cards
     * Is it valid or expired?
-* automate renewal creation and reminders
+* Automate renewal creation and reminders
     * Optional based on business processes (could automate this in many ways internally); not part of the initial package
     * automate renewal reminder emails
-* marking memberships as lapsed
+* Marking memberships as lapsed
     * End date field on Membership object
-* grace period
+* Grace period
     * Defined by business process/future requirement
     * Could be ___ Days
     * See periodic/recurring payments requirement below
-* multi-year/quarterly/monthly memberships
+* Multi-year/quarterly/monthly memberships
     * Defined by business process/future requirement
-* membership # associated with Contact(s)
+* Membership # associated with Contact(s)
     * Optional business process, could live on Membership Contact Role, Contact, Account, or custom object
-* suspending / cancelling memberships
+* Suspending / cancelling memberships
     * Could suspend either at Membership level (using picklist or setting the end date) or at Membership Contact Role
     * could automate using Affiliation status for business (if organization member has organization membership and then leaves organization)
-* periodic/recurring payments for memberships
+* Periodic/recurring payments for memberships
     * Payments are separate from memberships
     *Can be handled on Opportunity with Payments, or even Recurring Donations (utilizing NPSP)
-suspension of membership if recurring payment missed (Optional; could be automated/future)
+Suspension of membership if recurring payment missed (Optional; could be automated/future)
 * **Won't** Limit one membership per household (after subsequent discussions multiple memberships will be allowed per household)
     * Accidentally purchase multiple memberships
     * What happens when a second transaction comes up?
@@ -96,15 +96,15 @@ suspension of membership if recurring payment missed (Optional; could be automat
 
 * Overlapping membership levels, especially re: discounted levels like Senior or Student
     * This is a business process decision to be made by the organization; could assign additional Benefit Items based on org business process. Example: senior + student discount; can be assigned additional Benefits Item; Benefits object could have a senior/student level picklist or simply choose one over the other, could use discounting in Opportunity Products.
-* tying benefits to specific events, eg, seats, ads
+* Tying benefits to specific events, eg, seats, ads
     * Have flexibility to connect
     * Could create a lookup relationship from benefit to campaign
     * Membership comes with 10 course discounts per year. Wanted to keep track the total discounts used.
-* differentiate between membership benefit entitlements and actual receipt of benefits
+* Differentiate between membership benefit entitlements and actual receipt of benefits
     * Optional "benefits use" object could be built or simply use picklist on benefit item
-* track if member declines benefits - relates to tax-deductibility as well
+* Track if member declines benefits - relates to tax-deductibility as well
     * Could be supported according to business processes
-* benefits over longer period of time, including over multiple events
+* Benefits over longer period of time, including over multiple events
     * Supported
 * Benefit/purchase rollovers - yes, could be moved to another Benefits object
     * status in benefit Assignment - yes, could be picklist or additional object
