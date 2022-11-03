@@ -57,3 +57,8 @@ Note: The Membership automation above will handle the account and MCR updates.
 ## Affiliation Automation for Contacts with Active Memberships
 * When an Affiliation status changes to "Former" and the contact has an active MCR with the Account, then set the MCR End Date = today's date and the Status = Former.
 * When an Affiliation is deleted, and the Status = Current and the contact has an active MCR with the Account, then set the MCR End Date = today's date and the Status = Former.
+
+## Gift Membership for a Different Account
+When a payer buys a membership for another person, the Membership record is linked to the recipient account, not the payer's account.
+
+On the membership, the Opportunity field should be populated with the paying opportunity.  This represents the only link between the payer and the membership.
