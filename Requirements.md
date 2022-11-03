@@ -20,12 +20,12 @@ We've reviewed the list of requirements and confirmed that the model fits. Notes
     * Different setting (On/Off & X Days) based on Type?
     * Send email notification when the membership has expired (to member, staff, or both). Potentially inform of grace period when they can still renew/reactivate
 * Individual memberships
-    * Tracked w/ Membership object + Membership contact role junction object
+    * Tracked w/ Membership object + Membership Contact Role junction object
 * Dual & Household memberships
-    * Supported using one Membership object and a Contact Membership Role object for each "member" or recipient
+    * Supported using one Membership object and a Membership Contact Role object for each "member" or recipient
 * Organizational memberships
     * Multiple Contacts attached to a membership, not necessarily tied to the same Account from opportunity or membership
-    * Supported via Contact membership role
+    * Supported via Membership Contact Role
     * Membership can be assigned to specific or additional contacts - relevant for Organizational membership that grants membership to a specific number of members
     * Supported because Memberships don't flow down to Contacts via Account; Affiliations could be leveraged to automate if desired
 * Memberships without payment, eg, gift memberships & subscriptions
