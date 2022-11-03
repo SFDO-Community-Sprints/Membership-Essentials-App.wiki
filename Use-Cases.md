@@ -1,0 +1,48 @@
+# Use Cases
+
+This document was created during the November 2022 Sprint in San Francisco.
+
+## Acronyms
+MCR = Membership Contact Role
+
+## New Membership for a Household or Individual
+When a new Membership record is created for a household account, do the following steps:
+* Copy the membership Start Date, End Date and Status to the account fields.  This should be done in the Membership after-save flow.
+
+* Create MCR records with Start Date, End Date, Status, and Type fields populated.  If the Membership type is Household, then create an MCR for all contacts in the household.  If the type is Individual, create an MCR for the household's primary contact only.  This should be done in the Membership after-save flow.
+
+[TODO] On the account, populate the Primary Membership lookup field UNLESS the "Disable Primary Account" checkbox is ticked in the Membership Setting custom metadata.
+
+[TODO] On the primary contact, populate the Primary Membership lookup field UNLESS the "Disable Primary Contact" checkbox is ticked in the Membership Setting custom metadata.
+
+## New Membership for an Organization
+When a new Membership record is created for an organization account, do the following steps:
+* Copy the membership Start Date, End Date and Status to the account fields.  This should be done in the Membership after-save flow.
+
+* Create MCR records for all active contacts in the organization account.  Populate the Start Date, End Date, Status, and Type fields.
+
+[TODO] On the account, populate the Primary Membership lookup field UNLESS the "Disable Primary Account" checkbox is ticked in the Membership Setting custom metadata.
+
+
+## Automation for Existing Memberships
+When the following fields are modified in a membership record:
+* Start Date
+* End Date
+* Status
+
+It should update the corresponding fields on the related account, UNLESS the "Disable Primary Account" checkbox is ticked in the Membership Setting custom metadata.
+
+It should update the corresponding fields on the Membership Contact Role records.
+
+
+## Lapsed Membership for Household / Individual / Organization
+The Lapse Period (in days) is defined in the Membership Setting custom metadata in a record named "Default".
+
+A scheduled Batch Apex should run nightly to find the following categories of memberships:
+* Status = Current and End Date < today's date
+* Status = Lapsed and End Date < today's date + lapse period
+
+The batch does the following:
+* Update the membership records' Status field to Lapsed or Former depending on the conditions
+
+Note: The Membership automation above will handle the account and MCR updates.
