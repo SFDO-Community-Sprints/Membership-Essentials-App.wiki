@@ -116,7 +116,7 @@ suspension of membership if recurring payment missed (Optional; could be automat
 ## **Requirements to refine**
 BDI considerations
 
-![Image of Philly member poster notes](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/blob/master/images/MemberPosterPhoto.jpg)
+![Image of Philly member poster notes](https://user-images.githubusercontent.com/385234/199785067-e1577736-6574-4061-9143-63cdf853e6aa.jpg)
 Image of MemberPosterPhoto.jpg
 
 ## **Ongoing concerns**
