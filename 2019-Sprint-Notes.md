@@ -7,3 +7,10 @@
 ### Amsterdam Sprint
 * Also see prior sprint work done during Amsterdam Sprint in 2019 
 https://github.com/SFDO-Community-Sprints/Membership-Management
+
+### Images
+
+
+![InitialDataModel](https://user-images.githubusercontent.com/385234/199785047-71637e06-1896-4f3a-b92c-d93c09f1e216.jpg)
+
+![MemberPosterPhoto](https://user-images.githubusercontent.com/385234/199785067-e1577736-6574-4061-9143-63cdf853e6aa.jpg)
