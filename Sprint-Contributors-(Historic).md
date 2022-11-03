@@ -1,3 +1,12 @@
+**Project Team (SFO Sprint November 2022)**
+Leader: Chris Pifer
+List of all contributors: 
+Prabhu Rengaramanujam
+Kathy Waterworth
+Toby Ward
+Kevin Reynen
+David Cheng 
+
 **Project Team (Virtual Sprint June 2021 #2)**
 Leaders: Chris Pifer & Duncan McGovern
 List of all (other) Contributers: Abdoulaye Diop, Debbie Nevin, James Browne, Meliisa Hill Dees
