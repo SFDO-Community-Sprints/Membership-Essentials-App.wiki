@@ -13,7 +13,7 @@ ability to relate to an account (household or organization) and/or one/multiple 
          * ability to bundle orders of various products (donations, memberships, etc) on one opportunity
          * ability to renew a single membership record on a future opportunity (multiple OppProds can specify one membership)
          * ability to reference product pricing, add discounts
-    * GAU Allocation object: needs to be considered if we plan to allow a bundle opportunity where a dontion and membership are purchased together
+    * GAU Allocation object: needs to be considered if we plan to allow a bundle opportunity where a donation and membership are purchased together
         * provides summarized financial information relevant to accounting departments
 
 # Use Cases
