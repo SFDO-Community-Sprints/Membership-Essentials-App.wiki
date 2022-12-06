@@ -4,7 +4,7 @@
 Fields to track key membership dates and status (first start date, most recent start date, status and a primary membership lookup).
 ### What's next?
 Automation to set primary membership lookup. [Issue 39](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/issues/39)
-If NPSP is installed, wet primary contact on membership based upon the primary contact on the account [Issue 23](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/issues/23)
+If NPSP is installed, set primary contact on membership based upon the primary contact on the account [Issue 23](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/issues/23)
 ### What's possible for the future?
 Additional analytics and reporting
 ## Contact
