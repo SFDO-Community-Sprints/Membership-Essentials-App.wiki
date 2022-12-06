@@ -42,12 +42,12 @@ Use product and OLI to determine membership attributes - [branch needs to be rev
 
 # Security review process requirements.
 * Add field access checks to all fields referenced in Apex
-* Without sharing on Review membership [contact role service](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/blob/master/force-app/main/default/classes/MembershipContactRoleService.cls) - identify work-around or justification for without sharing code.
+* Change or justify the sharing on [membership contact role service](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/blob/master/force-app/main/default/classes/MembershipContactRoleService.cls)
 * Review the [security review process](https://trailhead.salesforce.com/content/learn/modules/isv_security_review/isv_security_review_prepare)
 * Review and run automated security scans 
-** [Checkmarx](https://security.secure.force.com/security/tools/forcecom/scanner?_ga=2.4927539.1897453527.1670340600-758169059.1670340600)
-** [Chimera](https://security.secure.force.com/sourcescanner/?_ga=2.4927539.1897453527.1670340600-758169059.1670340600)
-** [Code Analyzer Plug-in](https://forcedotcom.github.io/sfdx-scanner/)
-** [Zap](https://www.owasp.org/index.php/ZAP)
+  * [Checkmarx](https://security.secure.force.com/security/tools/forcecom/scanner?_ga=2.4927539.1897453527.1670340600-758169059.1670340600)
+  * [Chimera](https://security.secure.force.com/sourcescanner/?_ga=2.4927539.1897453527.1670340600-758169059.1670340600)
+  * [Code Analyzer Plug-in](https://forcedotcom.github.io/sfdx-scanner/)
+  * [Zap](https://www.owasp.org/index.php/ZAP)
 
 
