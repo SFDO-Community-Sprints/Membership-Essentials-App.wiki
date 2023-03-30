@@ -7,7 +7,9 @@
 [What does the package currently do]?
 
 ## Setup Steps
-* New scratch org: assign the Manage Memberships permission set
+* Create a new scratch org. If installing for your organization, be sure to test in a sandbox first
+* Note that NPSP/ Nonprofit Cloud will be required to take advantage of the NPSP Payment object, General Accounting Units, GAU Allocations, etc.
+* > Resource - [AppExchange Basics](https://trailhead.salesforce.com/content/learn/modules/appexchange_basics)
 * Automated reminder users will need to add a org-wide email address, specific that address for the Automated Process User in Automation settings, and schedule the Flow
 
 ## Getting Started
