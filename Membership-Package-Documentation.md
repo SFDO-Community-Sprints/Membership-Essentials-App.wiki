@@ -37,4 +37,4 @@ Behold: [Object Model](https://drive.google.com/file/d/1zu1199WF7od-WmdEsRz2L1fS
 * Permission Set: "Manage Memberships" - will need to assign when creating a new scratch org to access previous work
 
 **Data Dictionary**
-This [working document](https://docs.google.com/spreadsheets/d/1B1I9xvZy-TzkVSjIY2hMOYKR_Nkt3lSLpYklFZbz8ys/edit#gid=0) shows existing fields in the package.
+This [working document](https://docs.google.com/spreadsheets/d/1B1I9xvZy-TzkVSjIY2hMOYKR_Nkt3lSLpYklFZbz8ys/edit#gid=0) shows existing fields in the package. The data dictionary was updated during the March 2023 Community Sprint.
