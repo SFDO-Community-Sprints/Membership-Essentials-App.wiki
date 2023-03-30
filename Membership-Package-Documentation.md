@@ -7,11 +7,12 @@
 [What does the package currently do]?
 
 ## Setup Steps
-* Create a new scratch org. If installing for your organization, be sure to test in a sandbox first
-* 
-* > Note that NPSP/ Nonprofit Cloud will be required to take advantage of the NPSP Payment object, General Accounting Units, GAU Allocations, etc.
-* > > Resource - [AppExchange Basics](https://trailhead.salesforce.com/content/learn/modules/appexchange_basics)
-* Automated reminder users will need to add a org-wide email address, specific that address for the Automated Process User in Automation settings, and schedule the Flow
+### Create a new scratch org
+* If installing for your organization, be sure to test in a sandbox first
+* Note that NPSP/ Nonprofit Cloud will be required to take advantage of the NPSP Payment object, General Accounting Units, GAU Allocations, etc.
+* Resource - [AppExchange Basics](https://trailhead.salesforce.com/content/learn/modules/appexchange_basics)
+
+
 
 ## Getting Started
 * Start by adding standard membership(s) to Products. Custom fields available for membership Products include Renewal Option, Term, Term Unit, Grace Period (Days), Downgrade Path, and Upgrade Path. _(NOTE: A Product type for memberships has not been added at this time since Products cannot be deleted, only archived. Therefore, if a Product with a Membership Type was archived, this would prevent the org from being able to remove the managed package in the future. Alternatively, users can add Membership as a Product type themselves if they would like a different Page Layout for Membership Type Products.)_
