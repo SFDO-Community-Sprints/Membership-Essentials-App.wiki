@@ -24,6 +24,16 @@
 * Set the “Automated Process User Email Address” to reflect your newly created Organization-Wide Email address in the step above (Setup > Process Automation Settings)
 * Resource: [Emails from the Automated Process User](https://help.salesforce.com/s/articleView?id=release-notes.rn_forcecom_flow_set_from_email_address_for_automated_process_user.htm&release=226&type=5)
 
+### (placeholder - flow schedule update(s))
+* Navigate to Setup > Flows and update the schedule for the flow called X
+* Resource: [Schedule-Triggered Flow Considerations](https://help.salesforce.com/s/articleView?id=sf.flow_considerations_trigger_schedule.htm&type=5)
+
+### Customize Products object
+* Add custom fields to the Product page layout where desired: “Custom fields available for membership Products include Renewal Option, Term, Term Unit, Grace Period (Days), Downgrade Path, and Upgrade Path.”
+* Resource: [Customizing Page Layouts](https://help.salesforce.com/s/articleView?id=sf.customize_layoutcustomize_pd.htm&type=5)
+* Add Product Family picklist values if desired/needed
+* Resource: [Manage PIcklist Values](https://trailhead.salesforce.com/content/learn/modules/picklist_admin/picklist_admin_manage)
+
 ## Getting Started
 * Start by adding standard membership(s) to Products. Custom fields available for membership Products include Renewal Option, Term, Term Unit, Grace Period (Days), Downgrade Path, and Upgrade Path. _(NOTE: A Product type for memberships has not been added at this time since Products cannot be deleted, only archived. Therefore, if a Product with a Membership Type was archived, this would prevent the org from being able to remove the managed package in the future. Alternatively, users can add Membership as a Product type themselves if they would like a different Page Layout for Membership Type Products.)_
 
