@@ -34,6 +34,28 @@
 * Add Product Family picklist values if desired/needed
 * Resource: [Manage PIcklist Values](https://trailhead.salesforce.com/content/learn/modules/picklist_admin/picklist_admin_manage)
 
+### [Set up Products](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-customize-products) (App Launcher > Products) for memberships.
+* Sample Product Names:
+> * Individual Membership
+> * Dual Membership
+> * Family Membership
+> * Corporate Business Partner
+* You may add additional fields to the Product object if you need to track additional information about the product itself (e.g. max number of members or number of membership cards to print)
+
+### [Set Up Price Books](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-custom-price-books) (App Launcher > Price Books) for your overarching Membership Program
+* Resource: [Create Custom Price Books Unit | Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-custom-price-books)
+* Point to Salesforce help article? https://help.salesforce.com/s/articleView?id=sf.pricebooks_create.htm&type=5
+
+### Add Products to Pricebooks
+* Go back to the Products object and for each membership-related product, add the product to the appropriate price book(s)
+* Resource: Add products to price books https://help.salesforce.com/s/articleView?id=sf.comm_products_pricebooks.htm&type=5
+
+### Optional
+* Go to Setup > Object Manager > Membership Contact Role and add values to the Type picklist if desired/needed
+
+
+
+
 ## Getting Started
 * Start by adding standard membership(s) to Products. Custom fields available for membership Products include Renewal Option, Term, Term Unit, Grace Period (Days), Downgrade Path, and Upgrade Path. _(NOTE: A Product type for memberships has not been added at this time since Products cannot be deleted, only archived. Therefore, if a Product with a Membership Type was archived, this would prevent the org from being able to remove the managed package in the future. Alternatively, users can add Membership as a Product type themselves if they would like a different Page Layout for Membership Type Products.)_
 
