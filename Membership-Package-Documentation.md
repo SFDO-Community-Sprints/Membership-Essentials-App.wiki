@@ -17,13 +17,13 @@
 
 **Data Model**
 
-The Membership Schema uses a mix of Standard, NPSP, and Custom objects. It has been designed so that NPSP is not a dependency - you can use this model on its own.
+The Membership Schema uses a mix of Standard and Custom objects. It has been designed so that NPSP is not a dependency - you can use this model on its own. NPSP can be incorporated to make use of the Payment object along with the General Accounting Unit and GAU Allocation objects.
 
 Behold: [Object Model](https://drive.google.com/file/d/1zu1199WF7od-WmdEsRz2L1fSsu5cxvqJ/view)
 
 **Custom Objects**
 * Membership: This is the main object in the model and represents the membership for this account and/or contact. 
-* Membership Contact Role: This is similar to an Opportunity Contact Role and connects contacts to the membership. One membership may have many membership contact roles.
+* Membership Contact Role: This is similar to an Opportunity Contact Role and connects contacts to the membership. One membership may have many membership contact roles (e.g. family members).
 
 **Automation/Code**
 * Contact Trigger:
