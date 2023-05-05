@@ -12,6 +12,15 @@
 * Note that NPSP/ Nonprofit Cloud will be required to take advantage of the NPSP Payment object, General Accounting Units, GAU Allocations, etc.
 * Resource - [AppExchange Basics](https://trailhead.salesforce.com/content/learn/modules/appexchange_basics)
 
+If you're unfamiliar with Metecho:
+* Log in to Metecho using your GitHub login: https://metecho.herokuapp.com/login
+* Find the Membership Benefits and Schema Project: https://metecho.herokuapp.com/projects/membership-schema-and-benefits
+* Either Click on Create a Scratch Org at the top level or,
+1.	Click into the Epic for this Sprint
+2.	Click on the task you are assigned to
+3.	Click on Create a Scratch Org for the task
+
+
 ### Assign Permission Set
 * Assign the Manage Memberships permission set (Setup > Permission Sets)
 * Resource: [Assign Permission Sets to a Single User | Salesforce Security Guide](https://developer.salesforce.com/docs/atlas.en-us.securityImplGuide.meta/securityImplGuide/perm_sets_assigning.htm)
