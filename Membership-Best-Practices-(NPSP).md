@@ -8,7 +8,7 @@ If you go to the NPSP Settings tab, then click on Donations in the sidebar and t
 
 ### Membership Setup: Customizable Rollups
 * Details on setting up filter groups
-* Recommendation to set fields on contact or account as read-only for ALL profiles, including sys admins
+* Recommendation to set fields on contact or account as read-only for ALL profiles, including system admins
 * If you need to manually update membership information for a contact or household, you must do so on the most recent membership opportunity (or create a new membership opportunity, if necessary)
 
 ### Beyond the Basics: Extending Membership Functionality
