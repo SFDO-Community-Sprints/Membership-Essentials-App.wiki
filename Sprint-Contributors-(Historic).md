@@ -9,7 +9,7 @@ David Cheng
 
 **Project Team (Virtual Sprint June 2021 #2)**
 Leaders: Chris Pifer & Duncan McGovern
-List of all (other) Contributers: Abdoulaye Diop, Debbie Nevin, James Browne, Meliisa Hill Dees
+List of all (other) Contributers: Abdoulaye Diop, Debbie Nevin, James Browne, Melissa Hill Dees
 
 **Project Team (Virtual Sprint June 2021 #1)**
 Leaders: Chris Pifer & Duncan McGovern
