@@ -6,4 +6,4 @@ This project will not include a data model for benefits
 - Available benefits can be managed via association with other objects, campaign for promotional benefits, membership for standard benefits
 
 August 2025: Use of the Opportunity object
-The project is shifting from requiring the use of the Opportunity object to the optional use of the Opportunity object. Any MVP package automation based on the Opportunity object is being moved to the Membership Form Submission (MFS) object with the option to create or omit creation of an opportunity record when creating an MFS.
+- The project is shifting from requiring the use of the Opportunity object to the optional use of the Opportunity object. Any MVP package automation based on the Opportunity object is being moved to the Membership Form Submission (MFS) object with the option to create or omit creation of an opportunity record when creating an MFS.
