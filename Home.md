@@ -29,5 +29,5 @@ We use a combination of Cumulus & Metecho to progress unmerged branches and open
 [Membership Best Practices](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/wiki/Membership-Best-Practices)
 * Suggestions and guidance for getting the most out of existing NPSP functionality - work in progress, additions encouraged
 
-### Sprint-Specific Pages
-These can be searched for using the search bar at the side, just type the year of the Sprint (the first one being in 2019)
+### Sprint-Specific Pages (2019 - 2021)
+These can be searched for using the search bar at the side, just type the year of the Sprint.
