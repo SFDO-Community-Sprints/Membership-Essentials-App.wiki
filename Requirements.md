@@ -113,7 +113,7 @@ Suspension of membership if recurring payment missed (Optional; could be automat
 * Option for Donations from Donor Advised Funds (DAFs) to be contributed to donor but not calculated towards membership
     * DAFs are ineligible for benefits
 
-## **Requirements to refine**
+## **Requirements to Refine**
 BDI considerations
 
 ![Image of Philly member poster notes](https://user-images.githubusercontent.com/385234/199785067-e1577736-6574-4061-9143-63cdf853e6aa.jpg)
