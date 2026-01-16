@@ -119,7 +119,7 @@ BDI considerations
 ![Image of Philly member poster notes](https://user-images.githubusercontent.com/385234/199785067-e1577736-6574-4061-9143-63cdf853e6aa.jpg)
 Image of MemberPosterPhoto.jpg
 
-## **Ongoing concerns**
+## **Ongoing Concerns**
 * Complexity of the model
     * LDV performance issues
     * End-user friendliness
