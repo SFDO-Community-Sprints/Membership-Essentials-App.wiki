@@ -1,5 +1,3 @@
-We've reviewed the list of requirements and confirmed that the model fits. Notes below
-
 ## **Membership**
 
 * Track memberships or distinct types of memberships
