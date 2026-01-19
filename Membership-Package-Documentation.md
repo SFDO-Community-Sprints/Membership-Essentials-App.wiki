@@ -20,13 +20,13 @@
 * Log in to Metecho using your GitHub login: https://metecho.herokuapp.com/login
 * Find the Membership Schema and Benefits project: https://metecho.herokuapp.com/projects/membership-schema-and-benefits
 * Click into the Epic for this Sprint and either
-1.	Click on Create a Scratch Org below the progress bar under "My Epic Scratch Org" OR
-2.	Click on the task you are assigned to
-2.1.	Click on Create a Scratch Org for the task
-
-    * If installing for your organization, be sure to test in a sandbox first
-    * Note that NPSP will be required to take advantage of the NPSP Payment object, General Accounting Units, GAU Allocations, etc.
-    * Resource - [AppExchange Basics](https://trailhead.salesforce.com/content/learn/modules/appexchange_basics)
+    * Click on Create a Scratch Org below the progress bar under "My Epic Scratch Org" OR
+    * Click on the task you are assigned to
+        * Click on Create a Scratch Org for the task
+Note:
+* If installing for your organization, be sure to test in a sandbox first
+* Note that NPSP will be required to take advantage of the NPSP Payment object, General Accounting Units, GAU Allocations, etc.
+* Resource - [AppExchange Basics](https://trailhead.salesforce.com/content/learn/modules/appexchange_basics)
 
 ### Automated Testing Setup
 * Some testing setup steps are set up automatically when creating a scratch org in our Metecho epics after July 2025
@@ -59,6 +59,7 @@
     > * Corporate Business Partner
     * Monthly, quarterly, or lifetime memberships
 * Resources:
+
     *[Set up Products](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-customize-products) (App Launcher > Products)
     * [Set Up Price Books](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-custom-price-books) (App Launcher > Price Books)
     * Resource: [Add products to price books](https://help.salesforce.com/s/articleView?id=sf.comm_products_pricebooks.htm&type=5)
