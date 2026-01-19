@@ -92,7 +92,7 @@ Suspension of membership if recurring payment missed (Optional; could be automat
 
 ## **Benefits**
 
-* Overlapping membership levels, especially re: discounted levels like senior or student
+* Overlapping membership levels, especially regarding discounted levels like senior or student
     * This is a business process decision to be made by the organization; could assign additional benefit items based on org business process. Example: Senior + student discount; can be assigned additional benefits item; Benefits object could have a senior/student level picklist or simply choose one over the other, could use discounting in opportunity products.
 * Tying benefits to specific events, e.g. seats, ads
     * Have flexibility to connect
@@ -123,4 +123,4 @@ Image of MemberPosterPhoto.jpg
     * End-user friendliness
     * Distance between contact and benefits
 * Rollups
-* *How does a member renew?
+* How does a member renew?
