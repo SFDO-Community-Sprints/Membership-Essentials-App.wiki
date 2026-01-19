@@ -15,19 +15,18 @@
 # Sprint Testing Org Setup
 
 ## Setup Steps
-### Create a new scratch org
-* If installing for your organization, be sure to test in a sandbox first
-* Note that NPSP will be required to take advantage of the NPSP Payment object, General Accounting Units, GAU Allocations, etc.
-* Resource - [AppExchange Basics](https://trailhead.salesforce.com/content/learn/modules/appexchange_basics)
 
-If you're unfamiliar with Metecho:
+### Using Metecho:
 * Log in to Metecho using your GitHub login: https://metecho.herokuapp.com/login
 * Find the Membership Schema and Benefits project: https://metecho.herokuapp.com/projects/membership-schema-and-benefits
-* Either Click on Create a Scratch Org at the top level or,
-1.	Click into the Epic for this Sprint
+* Click into the Epic for this Sprint and either
+1.	Click on Create a Scratch Org below the progress bar under "My Epic Scratch Org" OR
 2.	Click on the task you are assigned to
-3.	Click on Create a Scratch Org for the task
+2.1.	Click on Create a Scratch Org for the task
 
+    * If installing for your organization, be sure to test in a sandbox first
+    * Note that NPSP will be required to take advantage of the NPSP Payment object, General Accounting Units, GAU Allocations, etc.
+    * Resource - [AppExchange Basics](https://trailhead.salesforce.com/content/learn/modules/appexchange_basics)
 
 ### Assign Permission Set
 * Assign the Memberships: Manage permission set (Setup > Permission Sets)
