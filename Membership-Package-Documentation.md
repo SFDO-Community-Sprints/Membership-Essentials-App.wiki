@@ -59,8 +59,7 @@ Note:
     > * Corporate Business Partner
     * Monthly, quarterly, or lifetime memberships
 * Resources:
-
-    *[Set up Products](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-customize-products) (App Launcher > Products)
+    * [Set up Products](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-customize-products) (App Launcher > Products)
     * [Set Up Price Books](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-custom-price-books) (App Launcher > Price Books)
     * Resource: [Add products to price books](https://help.salesforce.com/s/articleView?id=sf.comm_products_pricebooks.htm&type=5)
     * [Create Custom Price Books Unit | Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-custom-price-books)
