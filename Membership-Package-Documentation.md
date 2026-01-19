@@ -15,7 +15,7 @@
 
 The Membership Schema uses a mix of Standard and Custom objects. It has been designed so that NPSP/NPC is not a dependency - you can use this model on its own. NPSP can be incorporated to make use of the Payment object along with the General Accounting Unit and GAU Allocation objects.
 
-Behold: [Object Model](https://drive.google.com/file/d/1zu1199WF7od-WmdEsRz2L1fSsu5cxvqJ/view)
+[Object Model](https://lucid.app/lucidchart/9d4e1a54-0c00-4782-b618-4813dc93d099/edit?invitationId=inv_ceef80f4-ace0-46eb-aaa5-df6730b8be05&page=J9k~tkNxTMTD#)
 
 **Custom Objects**
 * Membership: This is the main object in the model and represents the membership for this account and/or contact. 
@@ -34,7 +34,7 @@ Behold: [Object Model](https://drive.google.com/file/d/1zu1199WF7od-WmdEsRz2L1fS
 * Permission Set: "Memberships: Manage"
 
 **Data Dictionary**
-This [working document](https://docs.google.com/spreadsheets/d/1B1I9xvZy-TzkVSjIY2hMOYKR_Nkt3lSLpYklFZbz8ys/edit#gid=0) shows existing fields in the package.
+* This [working document](https://drive.google.com/drive/folders/1U7hvcIN6r2w-xjZEN3pVpt4DfVG7AGhz) shows existing fields in the package.
 
 # Package Documentation for End Users (work in progress - last updated in March 2025)
 * [Membership Essentials App - Package Documentation](https://sfdo-community-sprints.github.io/Membership-Essentials-Documentation)
