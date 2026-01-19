@@ -12,6 +12,8 @@
 ### Membership Dates & Status
 [What does the package currently do]?
 
+# Sprint Testing Org Setup
+
 ## Setup Steps
 ### Create a new scratch org
 * If installing for your organization, be sure to test in a sandbox first
