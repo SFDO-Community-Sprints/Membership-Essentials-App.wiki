@@ -1,4 +1,5 @@
 # Package documentation for end users (work in progress)
+* [Membership Essentials](https://sfdo-community-sprints.github.io/Membership-Essentials-Documentation)
 # Current Functionality
 
 ### Membership Dates & Status
