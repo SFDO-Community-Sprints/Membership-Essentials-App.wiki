@@ -14,9 +14,11 @@
 * Track retention, renewal, and reacquisition
     * Custom fields for dates and statuses on a custom object
     * Automate labeling of membership opportunities as new, renewal, reacquisition (could be a future iteration)
-* Automated renewal reminders (X days before) - Sends email
-    * Different settings (On/Off & X Days) based on Type?
-    * Send email notification when the membership has expired (to member, staff, or both). Potentially inform of grace period when they can still renew/reactivate.
+* Automate renewal creation and reminders
+    * Optional, based on business processes (could automate this in many ways internally); Not part of the initial package (MVP).
+    * Automate renewal reminder emails
+        * Different settings (On/Off & X Days) based on Type?
+        * Send email notification when the membership has expired (to member, staff, or both). Potentially inform of grace period when they can still renew/reactivate.
 * Individual memberships
     * Tracked w/ Membership object + Membership Contact Role junction object
 * Dual & Household memberships
@@ -54,9 +56,6 @@
     * Bar code and/or [QR code?!](https://sfdctechie.wordpress.com/2017/09/02/generate-qr-code-for-any-salesforce-object/#:~:text=Fill%20field%20name%20with%20%E2%80%9CQR)
     * VF to print off cards
     * Is it valid or expired?
-* Automate renewal creation and reminders
-    * Optional, based on business processes (could automate this in many ways internally); Not part of the initial package (MVP).
-    * Automate renewal reminder emails
 * Marking memberships as lapsed
     * End date field on Membership object
 * Grace period
