@@ -2,23 +2,10 @@
 
 * Track memberships or distinct types of memberships
     * The "Membership" object can encompass memberships as well as sponsorships (corporate memberships), provides a high-level overview of allocated benefits and usage of those benefits.
-    * Record Types could be used to define sponsorships, benefits, and other specific distinctions.
-    * Ability to create different types of membership (Individual and Business) with different requirements for each level ($500 may qualify for Individual Gold Membership or a Silver Membership for a business membership).
-* Ability to declaratively set start/end dates (one year vs. calendar year vs. specific dates throughout the year i.e. quarterly - Do they get more or fewer days?).
-    * Monthly, quarterly, or annual renewals
-* Ability to easily extend/renew memberships
-    * Through automated email reminder to member?
-* Automate renewal period (set logic for whether an overlapping membership extends/renews or is counted as an additional gift/non-membership)
-    * Payments received X days before end date and X days after end date = Renewal
-    * Grace period - New membership or extension?
-* Track retention, renewal, and reacquisition
-    * Custom fields for dates and statuses on a custom object
-    * Automate labeling of membership opportunities as new, renewal, reacquisition (could be a future iteration)
-* Automate renewal creation and reminders
-    * Optional, based on business processes (could automate this in many ways internally); Not part of the initial package (MVP).
-    * Automate renewal reminder emails
-        * Different settings (On/Off & X Days) based on Type?
-        * Send email notification when the membership has expired (to member, staff, or both). Potentially inform of grace period when they can still renew/reactivate.
+    * Membership levels & products
+        * Retains current flexibility to use either a membership picklist on Membership (rather than opportunity) or use various record types or products to track this.    
+        * Record Types could be used to define sponsorships, benefits, and other specific distinctions.
+        * Ability to create different types of membership (Individual and Business) with different requirements for each level ($500 may qualify for Individual Gold Membership or a Silver Membership for a business membership).
 * Individual memberships
     * Tracked w/ Membership object + Membership Contact Role junction object
 * Dual & Household memberships
@@ -34,18 +21,50 @@
 * Gifted Memberships
     * Someone pays for some someone else's membership (sponsorship or Pay It Forward model)
     * Anonymous gift memberships (email notification suppression?)
-* Allow a member to upgrade their membership or obtain a renewal in advance of expiration
-    * Prorated amounts
-    * Handling partial membership time period
+* Membership # associated with Contact(s)
+    * Optional business process, could live on Membership Contact Role, contact, account, or custom object
 * Easily allow internal Salesforce users to create membership orders from an opportunity or create memberships directly
+* Ability to declaratively set start/end dates (one year vs. calendar year vs. specific dates throughout the year i.e. quarterly - Do they get more or fewer days?).
+    * Multi-year/quarterly/monthly memberships
+        * Defined by business process/future requirement
+    * Monthly, quarterly, or annual renewals
+* Ability to easily extend/renew memberships
+    * Automate renewal creation and reminders (optional)
+        * Based on business processes (could automate this in many ways internally); Not part of the initial package (MVP).
+        * Automate renewal reminder emails
+            * Different settings (On/Off & X Days) based on Type?
+            * Send email notification when the membership has expired (to member, staff, or both). Potentially inform of grace period when they can still renew/reactivate.
+    * Allow a member to upgrade their membership or obtain a renewal in advance of expiration
+        * Prorated amounts
+        * Handling partial membership time period
+* Automate renewal period (set logic for whether an overlapping membership extends/renews or is counted as an additional gift/non-membership)
+    * Payments received X days before end date and X days after end date = Renewal
+    * Grace period - New membership or extension?
+* Marking memberships as lapsed
+    * End date field on Membership object
+* Grace period
+    * Defined by business process/future requirement
+    * Could be ___ Days
+    * See periodic/recurring payments requirement below
+* Track retention, renewal, and reacquisition
+    * Custom fields for dates and statuses on a custom object
+    * Automate labeling of membership opportunities as new, renewal, reacquisition (could be a future iteration)
+* Suspending / Cancelling memberships
+    * Could suspend either at Membership level (using picklist or setting the end date) or at Membership Contact Role
+    * Could automate using affiliation status for business (if organization member has organization membership and then leaves organization)
 * Option for membership approval
     * Foster care scenario - may need to ensure someone can't auto-access
     * Alumni scenario - Is a person actually an alum?
     * Banned scenario - Was someone prohibited from becoming a member?
-* Membership levels & products
-    * Retains current flexibility to use either a membership picklist on Membership (rather than opportunity) or use various record types or products to track this.
 * Keep track of multiple memberships assigned to a single contact
     * Could have multiple active memberships
+* Periodic/recurring payments for memberships
+    * Payments are separate from memberships
+    * Can be handled on opportunity with payments, or even recurring donations (utilizing NPSP)
+* Suspension of membership if recurring payment missed (Optional; could be automated/future)
+    * **Won't** Limit one membership per household (after subsequent discussions multiple memberships will be allowed per household)
+    * Accidentally purchase multiple memberships
+    * What happens when a second transaction comes up?
 * Personal Membership/Non-tax deductible amount
     * Flexibility to use either opportunity or opportunity product for this
 * Acknowledgements & Receipting
@@ -56,26 +75,6 @@
     * Bar code and/or [QR code?!](https://sfdctechie.wordpress.com/2017/09/02/generate-qr-code-for-any-salesforce-object/#:~:text=Fill%20field%20name%20with%20%E2%80%9CQR)
     * VF to print off cards
     * Is it valid or expired?
-* Marking memberships as lapsed
-    * End date field on Membership object
-* Grace period
-    * Defined by business process/future requirement
-    * Could be ___ Days
-    * See periodic/recurring payments requirement below
-* Multi-year/quarterly/monthly memberships
-    * Defined by business process/future requirement
-* Membership # associated with Contact(s)
-    * Optional business process, could live on Membership Contact Role, contact, account, or custom object
-* Suspending / Cancelling memberships
-    * Could suspend either at Membership level (using picklist or setting the end date) or at Membership Contact Role
-    * Could automate using affiliation status for business (if organization member has organization membership and then leaves organization)
-* Periodic/recurring payments for memberships
-    * Payments are separate from memberships
-    * Can be handled on opportunity with payments, or even recurring donations (utilizing NPSP)
-Suspension of membership if recurring payment missed (Optional; could be automated/future)
-* **Won't** Limit one membership per household (after subsequent discussions multiple memberships will be allowed per household)
-    * Accidentally purchase multiple memberships
-    * What happens when a second transaction comes up?
 * Standard reporting
     * All members, active members, expired members
     * Overlapping memberships
