@@ -1,6 +1,3 @@
-# Package Documentation for End Users (work in progress - last updated in March 2025)
-* [Membership Essentials App - Package Documentation](https://sfdo-community-sprints.github.io/Membership-Essentials-Documentation)
-
 # Current Functionality
 
 ### Membership Form Submission
@@ -11,6 +8,9 @@
 
 ### Membership Dates & Status
 [What does the package currently do]?
+
+# Package Documentation for End Users (work in progress - last updated in March 2025)
+* [Membership Essentials App - Package Documentation](https://sfdo-community-sprints.github.io/Membership-Essentials-Documentation)
 
 # Sprint Testing Org Setup
 
