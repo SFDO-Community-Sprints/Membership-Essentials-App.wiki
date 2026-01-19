@@ -91,11 +91,11 @@
 ## **Benefits**
 
 * Overlapping membership levels, especially regarding discounted levels like senior or student
-    * This is a business process decision to be made by the organization; could assign additional benefit items based on org business process. Example: Senior + student discount; can be assigned additional benefits item; Benefits object could have a senior/student level picklist or simply choose one over the other, could use discounting in opportunity products.
-* Tying benefits to specific events, e.g. seats, ads
+    * This is a business process decision to be made by the organization; could assign additional benefit items based on org business process. Benefits object could have a senior/student level picklist or simply choose one over the other. Could use discounting in opportunity products.
+* Tying benefits to specific events, e.g. seats, ads, etc.
     * Have flexibility to connect
     * Could create a lookup relationship from benefit to campaign
-    * Membership comes with 10 course discounts per year. Wanted to keep track the total discounts used.
+    * Membership comes with 10 course discounts per year. Wanted to keep track of the total discounts used.
 * Differentiate between membership benefit entitlements and actual receipt of benefits
     * Optional "benefits use" object could be built or simply use picklist on benefit item
 * Track if member declines benefits - relates to tax-deductibility as well
