@@ -47,7 +47,7 @@ If you're unfamiliar with Metecho:
 * Add custom fields to the Product page layout where desired: “Custom fields available for membership Products include Renewal Option, Term, Term Unit, Grace Period (Days), Downgrade Path, and Upgrade Path.”
 * Resource: [Customizing Page Layouts](https://help.salesforce.com/s/articleView?id=sf.customize_layoutcustomize_pd.htm&type=5)
 * Add Product Family picklist values if desired/needed
-* Resource: [Manage PIcklist Values](https://trailhead.salesforce.com/content/learn/modules/picklist_admin/picklist_admin_manage)
+* Resource: [Manage Picklist Values](https://trailhead.salesforce.com/content/learn/modules/picklist_admin/picklist_admin_manage)
 
 ### [Set up Products](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-customize-products) (App Launcher > Products) for memberships
 * Sample Product Names:
@@ -59,7 +59,7 @@ If you're unfamiliar with Metecho:
 
 ### [Set Up Price Books](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-custom-price-books) (App Launcher > Price Books) for your overarching Membership Program
 * Resource: [Create Custom Price Books Unit | Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-custom-price-books)
-* Salesforce Help Article: [Create a Custom Price Book](https://help.salesforce.com/s/articleView?id=sf.pricebooks_create.htm&type=5)
+* Salesforce Help Article: [Create Custom Price Books](https://help.salesforce.com/s/articleView?id=sf.pricebooks_create.htm&type=5)
 
 ### Add Products to Price Books
 * Go back to the Product object and add the product(s) to the appropriate price book(s) for each membership related product.
