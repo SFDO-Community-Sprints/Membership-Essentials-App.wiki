@@ -1,3 +1,4 @@
+# Package documentation for end users (work in progress)
 # Current Functionality
 
 ### Membership Dates & Status
