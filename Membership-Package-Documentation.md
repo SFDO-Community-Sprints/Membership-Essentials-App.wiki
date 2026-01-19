@@ -1,22 +1,26 @@
-# Package documentation for end users (work in progress)
+# Package Documentation for End Users (work in progress - last updated in March 2025)
 * [Membership Essentials](https://sfdo-community-sprints.github.io/Membership-Essentials-Documentation)
+
 # Current Functionality
 
-### Membership Dates & Status
+### Membership Form Submission
 [What does the package currently do]?
 
 ### Membership Contact Roles
 [What does the package currently do]?
 
+### Membership Dates & Status
+[What does the package currently do]?
+
 ## Setup Steps
 ### Create a new scratch org
 * If installing for your organization, be sure to test in a sandbox first
-* Note that NPSP/ Nonprofit Cloud will be required to take advantage of the NPSP Payment object, General Accounting Units, GAU Allocations, etc.
+* Note that NPSP will be required to take advantage of the NPSP Payment object, General Accounting Units, GAU Allocations, etc.
 * Resource - [AppExchange Basics](https://trailhead.salesforce.com/content/learn/modules/appexchange_basics)
 
 If you're unfamiliar with Metecho:
 * Log in to Metecho using your GitHub login: https://metecho.herokuapp.com/login
-* Find the Membership Benefits and Schema Project: https://metecho.herokuapp.com/projects/membership-schema-and-benefits
+* Find the Membership Schema and Benefits project: https://metecho.herokuapp.com/projects/membership-schema-and-benefits
 * Either Click on Create a Scratch Org at the top level or,
 1.	Click into the Epic for this Sprint
 2.	Click on the task you are assigned to
@@ -24,7 +28,7 @@ If you're unfamiliar with Metecho:
 
 
 ### Assign Permission Set
-* Assign the Manage Memberships permission set (Setup > Permission Sets)
+* Assign the Memberships: Manage permission set (Setup > Permission Sets)
 * Resource: [Assign Permission Sets to a Single User | Salesforce Security Guide](https://developer.salesforce.com/docs/atlas.en-us.securityImplGuide.meta/securityImplGuide/perm_sets_assigning.htm)
 
 ### Org-Wide Email Address
@@ -35,17 +39,17 @@ If you're unfamiliar with Metecho:
 * Set the “Automated Process User Email Address” to reflect your newly created Organization-Wide Email address in the step above (Setup > Process Automation Settings)
 * Resource: [Emails from the Automated Process User](https://help.salesforce.com/s/articleView?id=release-notes.rn_forcecom_flow_set_from_email_address_for_automated_process_user.htm&release=226&type=5)
 
-### (placeholder - flow schedule update(s))
+### (Placeholder - Flow Schedule Update(s))
 * Navigate to Setup > Flows and update the schedule for the flow called X
 * Resource: [Schedule-Triggered Flow Considerations](https://help.salesforce.com/s/articleView?id=sf.flow_considerations_trigger_schedule.htm&type=5)
 
-### Customize Products object
+### Customize Product Object
 * Add custom fields to the Product page layout where desired: “Custom fields available for membership Products include Renewal Option, Term, Term Unit, Grace Period (Days), Downgrade Path, and Upgrade Path.”
 * Resource: [Customizing Page Layouts](https://help.salesforce.com/s/articleView?id=sf.customize_layoutcustomize_pd.htm&type=5)
 * Add Product Family picklist values if desired/needed
 * Resource: [Manage PIcklist Values](https://trailhead.salesforce.com/content/learn/modules/picklist_admin/picklist_admin_manage)
 
-### [Set up Products](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-customize-products) (App Launcher > Products) for memberships.
+### [Set up Products](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-customize-products) (App Launcher > Products) for memberships
 * Sample Product Names:
 > * Individual Membership
 > * Dual Membership
@@ -57,8 +61,8 @@ If you're unfamiliar with Metecho:
 * Resource: [Create Custom Price Books Unit | Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-custom-price-books)
 * Point to Salesforce help article? https://help.salesforce.com/s/articleView?id=sf.pricebooks_create.htm&type=5
 
-### Add Products to Pricebooks
-* Go back to the Products object and for each membership-related product, add the product to the appropriate price book(s)
+### Add Products to Price Books
+* Go back to the Product object and add the product(s) to the appropriate price book(s) for each membership related product.
 * Resource: Add products to price books https://help.salesforce.com/s/articleView?id=sf.comm_products_pricebooks.htm&type=5
 
 ### Optional
