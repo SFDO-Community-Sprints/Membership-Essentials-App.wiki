@@ -34,7 +34,7 @@ The Membership Schema uses a mix of Standard and Custom objects. It has been des
 * Permission Set: "Memberships: Manage"
 
 **Data Dictionary**
-* This [working document](https://drive.google.com/drive/folders/1U7hvcIN6r2w-xjZEN3pVpt4DfVG7AGhz) shows existing fields in the package.
+* This [working document](https://docs.google.com/spreadsheets/d/1WuP1he77H4uRwQrWksyULA1vWc-GOR9f/edit?gid=871687937#gid=871687937) shows existing fields in the package.
 
 # Package Documentation for End Users (work in progress - last updated in March 2025)
 * [Membership Essentials App - Package Documentation](https://sfdo-community-sprints.github.io/Membership-Essentials-Documentation)
