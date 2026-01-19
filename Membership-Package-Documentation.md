@@ -1,5 +1,5 @@
 # Package Documentation for End Users (work in progress - last updated in March 2025)
-* [Membership Essentials](https://sfdo-community-sprints.github.io/Membership-Essentials-Documentation)
+* [Membership Essentials App - Package Documentation](https://sfdo-community-sprints.github.io/Membership-Essentials-Documentation)
 
 # Current Functionality
 
