@@ -59,11 +59,11 @@ If you're unfamiliar with Metecho:
 
 ### [Set Up Price Books](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-custom-price-books) (App Launcher > Price Books) for your overarching Membership Program
 * Resource: [Create Custom Price Books Unit | Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-custom-price-books)
-* Point to Salesforce help article? https://help.salesforce.com/s/articleView?id=sf.pricebooks_create.htm&type=5
+* Salesforce Help Article: [Create a Custom Price Book](https://help.salesforce.com/s/articleView?id=sf.pricebooks_create.htm&type=5)
 
 ### Add Products to Price Books
 * Go back to the Product object and add the product(s) to the appropriate price book(s) for each membership related product.
-* Resource: Add products to price books https://help.salesforce.com/s/articleView?id=sf.comm_products_pricebooks.htm&type=5
+* Resource: [Add products to price books](https://help.salesforce.com/s/articleView?id=sf.comm_products_pricebooks.htm&type=5)
 
 ### Optional
 * Go to Setup > Object Manager > Membership Contact Role and add values to the Type picklist if desired/needed
