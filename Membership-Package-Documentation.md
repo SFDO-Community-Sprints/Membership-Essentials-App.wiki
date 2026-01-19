@@ -47,10 +47,6 @@
 * Account object: Account Layout for Memberships as default for the system administrator
 * Contact object: Contact Layout for Memberships as default for the system administrator
 
-### Optional Testing Setup
-* Move the Memberships app to the top of the app launcher
-* For each object in the Memberships app, pin the All list views
-
 ### Products Setup
 * Update all products to the Product Family "Membership"
 * Add each product to the Standard price book and activate it
@@ -62,12 +58,16 @@
     > * Family Membership
     > * Corporate Business Partner
     * Monthly, quarterly, or lifetime memberships
-* Resources: 
+* Resources:
     *[Set up Products](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-customize-products) (App Launcher > Products)
     * [Set Up Price Books](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-custom-price-books) (App Launcher > Price Books)
     * Resource: [Add products to price books](https://help.salesforce.com/s/articleView?id=sf.comm_products_pricebooks.htm&type=5)
     * [Create Custom Price Books Unit | Salesforce Trailhead](https://trailhead.salesforce.com/content/learn/projects/manage-products-prices-quotes-orders/create-custom-price-books)
     * Salesforce Help Article: [Create Custom Price Books](https://help.salesforce.com/s/articleView?id=sf.pricebooks_create.htm&type=5)
+
+### Optional Testing Setup
+* Move the Memberships app to the top of the app launcher
+* For each object in the Memberships app, pin the All list views
 
 ## Getting Started
 * Start by adding standard membership(s) to Products. Custom fields available for membership Products include Renewal Option, Term, Term Unit, Grace Period (Days), Downgrade Path, and Upgrade Path. _(NOTE: A Product type for memberships has not been added at this time since Products cannot be deleted, only archived. Therefore, if a Product with a Membership Type was archived, this would prevent the org from being able to remove the managed package in the future. Alternatively, users can add Membership as a Product type themselves if they would like a different Page Layout for Membership Type Products.)_
