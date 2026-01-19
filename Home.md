@@ -1,4 +1,4 @@
-# Welcome to the Membership Essentials App wiki!
+# Welcome to the Membership Essentials App Wiki!
 
 ### Please read before starting new development:
 We use a combination of Cumulus & Metecho to progress unmerged branches and open [Issues](https://github.com/SFDO-Community-Sprints/MembershipSchemaAndBenefits/issues) (where we file all the tasks); try to wrap everything up at the end of each sprint so the next sprint doesn't have to start by figuring out what still needs to be merged.
